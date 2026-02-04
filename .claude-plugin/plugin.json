@@ -1,0 +1,31 @@
+{
+  "name": "knowledge-management",
+  "version": "2.0.0",
+  "description": "Personal knowledge management system for organizing files, cataloging literature, and maintaining consistent knowledge architecture. Configurable per-project via .claude/knowledge-management.local.md.",
+  "author": {
+    "name": "Orlando Bruno"
+  },
+  "keywords": [
+    "knowledge-management",
+    "pkm",
+    "literature",
+    "organization",
+    "cataloging",
+    "file-organization",
+    "para-method"
+  ],
+  "agents": [
+    "agents/knowledge-architect.md",
+    "agents/literature-cataloger.md"
+  ],
+  "skills": [
+    "skills/init-config.md",
+    "skills/organize-content.md",
+    "skills/catalog-literature.md"
+  ],
+  "commands": [
+    "commands/init.md",
+    "commands/organize.md",
+    "commands/catalog.md"
+  ]
+}
